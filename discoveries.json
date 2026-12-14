@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-14",
   "discoveries": [
     {
       "cuisineName": "ウズベキスタン・中央アジア料理",
       "flag": "🇺🇿",
-      "totalCount": 27,
+      "totalCount": 10,
       "byArea": {
         "tokyo-outside": {
           "count": 10,
@@ -22,10 +22,22 @@
               "area": "文京区"
             },
             {
+              "name": "SAFIA",
+              "address": "日本、〒120-0004 東京都足立区東綾瀬２丁目３−５ ワコーレアヤセ２",
+              "placeId": "ChIJ3zpNLr6PGGARPoffblu-kXs",
+              "area": "足立区"
+            },
+            {
               "name": "ウイグルレストラン シルクロード・タリム(新疆料理)",
               "address": "日本、〒160-0023 東京都新宿区西新宿３丁目１５−８",
               "placeId": "ChIJ9WBWai3zGGAR4PZkxBzZs10",
               "area": "新宿区"
+            },
+            {
+              "name": "シルクロードウイグル料理 アリババ HALAL 上野",
+              "address": "日本、〒110-0005 東京都台東区上野７丁目２−１ 南大門上野駅前ビル 5F",
+              "placeId": "ChIJV3d9cgCPGGARvLdUCbW-I_o",
+              "area": "台東区"
             },
             {
               "name": "Halal Sakura & Utopia Kebab",
@@ -34,22 +46,10 @@
               "area": "台東区"
             },
             {
-              "name": "Restaurant Central Asia",
-              "address": "C-LG-1a, Block C, Megan Avenue, 2, Jalan Yap Kwan Seng, 50450 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, マレーシア",
-              "placeId": "ChIJAQBAjdk3zDER1YY3d7m-I4w",
-              "area": ""
-            },
-            {
-              "name": "SAFIA",
-              "address": "日本、〒120-0004 東京都足立区東綾瀬２丁目３−５ ワコーレアヤセ２",
-              "placeId": "ChIJ3zpNLr6PGGARPoffblu-kXs",
-              "area": "足立区"
-            },
-            {
-              "name": "シルクロードウイグル料理 アリババ HALAL 上野",
-              "address": "日本、〒110-0005 東京都台東区上野７丁目２−１ 南大門上野駅前ビル 5F",
-              "placeId": "ChIJV3d9cgCPGGARvLdUCbW-I_o",
-              "area": "台東区"
+              "name": "ザクロ",
+              "address": "日本、〒116-0013 東京都荒川区西日暮里３丁目１３−２ スタジオ谷中 1 階",
+              "placeId": "ChIJw3_kWNGNGGARDt4zpmHxNWQ",
+              "area": "荒川区"
             },
             {
               "name": "東京穆斯林飯店",
@@ -70,140 +70,58 @@
               "area": "新宿区"
             }
           ]
-        },
-        "yokohama-kawasaki": {
-          "count": 10,
-          "restaurants": [
-            {
-              "name": "グランド サマルカンド",
-              "address": "日本、〒113-0031 東京都文京区根津１丁目１−１９ シティハイツ根津",
-              "placeId": "ChIJLdvWwSWNGGAR0hcdc3l1drs",
-              "area": "文京区"
-            },
-            {
-              "name": "サマルカンド テラス",
-              "address": "日本、〒169-0075 東京都新宿区高田馬場３丁目５−５ 3F",
-              "placeId": "ChIJdcolegeNGGARlrm7hwY9do4",
-              "area": "新宿区"
-            },
-            {
-              "name": "アロヒディン 日本橋店",
-              "address": "日本、〒103-0027 東京都中央区日本橋２丁目１６−４ 山田ビル 1階",
-              "placeId": "ChIJq6otzFmJGGAR6BbBe_AmyHw",
-              "area": "中央区"
-            },
-            {
-              "name": "Madinah Uzbek Restaurant",
-              "address": "10253 Bustleton Ave, Philadelphia, PA 19116 アメリカ合衆国",
-              "placeId": "ChIJA8TrCB-zxokRHmdXNGg8ZaM",
-              "area": ""
-            },
-            {
-              "name": "Ansor Halal Uzbek Restaurant",
-              "address": "94-03 63rd Dr, Rego Park, NY 11374 アメリカ合衆国",
-              "placeId": "ChIJJ3w1DABfwokRQ7EQ0IweO_8",
-              "area": ""
-            },
-            {
-              "name": "横浜大世界",
-              "address": "日本、〒231-0023 神奈川県横浜市中区山下町９７ 横浜中華 街・天 長門正面",
-              "placeId": "ChIJHdJrTuJcGGARGt8tEB4cC0U",
-              "area": "横浜市中区山下町"
-            },
-            {
-              "name": "Zira Uzbek Kitchen",
-              "address": "7422 Melrose Ave, Los Angeles, CA 90046 アメリカ合衆国",
-              "placeId": "ChIJCx90FgC_woARX-Q76u19ppc",
-              "area": ""
-            },
-            {
-              "name": "ANJIR UZBEK HALAL CUISINE",
-              "address": "1340 Butterfield Rd, Downers Grove, IL 60515 アメリカ合衆国",
-              "placeId": "ChIJF5xCcPZTDogRgPpOUGfIr4E",
-              "area": ""
-            },
-            {
-              "name": "Urgut Osh Markazi",
-              "address": "816 Coney Island Ave, Brooklyn, NY 11218 アメリカ合衆国",
-              "placeId": "ChIJfQeeCxxbwokRECw3oEt7rYA",
-              "area": ""
-            },
-            {
-              "name": "GoodTime東京赤坂",
-              "address": "日本、〒107-0052 東京都港区赤坂７丁目９−６ MIMARU東京赤坂 １F",
-              "placeId": "ChIJ_wwe6dCLGGARs54w-FZGxx4",
-              "area": "港区"
-            }
-          ]
-        },
-        "kanagawa-other": {
-          "count": 7,
-          "restaurants": [
-            {
-              "name": "サマルカンド テラス",
-              "address": "日本、〒169-0075 東京都新宿区高田馬場３丁目５−５ 3F",
-              "placeId": "ChIJdcolegeNGGARlrm7hwY9do4",
-              "area": "新宿区"
-            },
-            {
-              "name": "グランド サマルカンド",
-              "address": "日本、〒113-0031 東京都文京区根津１丁目１−１９ シティハイツ根津",
-              "placeId": "ChIJLdvWwSWNGGAR0hcdc3l1drs",
-              "area": "文京区"
-            },
-            {
-              "name": "ASIAN DINING ALIBABA 東方町店",
-              "address": "日本、〒224-0045 神奈川県横浜市都筑区東方町３４２−１",
-              "placeId": "ChIJK3SIDutYGGARiSLHLlLHFPI",
-              "area": "横浜市"
-            },
-            {
-              "name": "SAFIA",
-              "address": "日本、〒120-0004 東京都足立区東綾瀬２丁目３−５ ワコーレアヤセ２",
-              "placeId": "ChIJ3zpNLr6PGGARPoffblu-kXs",
-              "area": "足立区"
-            },
-            {
-              "name": "Halal Sakura & Utopia Kebab",
-              "address": "日本、〒110-0003 東京都台東区根岸２丁目１８−１１ ルート根岸第２ビル 1F・2F",
-              "placeId": "ChIJn4ii2YCOGGARnj3-PUaZ_Qg",
-              "area": "台東区"
-            },
-            {
-              "name": "Zira Uzbek Kitchen",
-              "address": "7422 Melrose Ave, Los Angeles, CA 90046 アメリカ合衆国",
-              "placeId": "ChIJCx90FgC_woARX-Q76u19ppc",
-              "area": ""
-            },
-            {
-              "name": "横浜大世界",
-              "address": "日本、〒231-0023 神奈川県横浜市中区山下町９７ 横浜中華 街・天 長門正面",
-              "placeId": "ChIJHdJrTuJcGGARGt8tEB4cC0U",
-              "area": "横浜市中区山下町"
-            }
-          ]
         }
       }
     },
     {
       "cuisineName": "ロシア・旧ソ連系料理",
       "flag": "🇷🇺",
-      "totalCount": 2,
+      "totalCount": 7,
       "byArea": {
         "kanagawa-other": {
-          "count": 2,
+          "count": 7,
           "restaurants": [
             {
-              "name": "うくるてぃえ Укрытие",
-              "address": "日本、〒231-0042 神奈川県横浜市中区福富町西通り−51−２ ベルポリスパティオ 2階",
-              "placeId": "ChIJEyg6QixdGGARrTpHeCppww0",
-              "area": "横浜市中区福富町"
+              "name": "Dining & Bar KARAVAI(カラワイ)",
+              "address": "日本、〒231-0055 神奈川県横浜市中区末吉町３丁目５８−５",
+              "placeId": "ChIJgUN1ynldGGARnIvppSQ6Oog",
+              "area": "横浜市中区末吉町"
+            },
+            {
+              "name": "ロシア料理 火の鳥",
+              "address": "日本、〒239-0841 神奈川県横須賀市野比２丁目２１−１９",
+              "placeId": "ChIJbREiTf89GGARunKZGhWU6Q8",
+              "area": "横須賀市"
             },
             {
               "name": "TWINS",
               "address": "日本、〒214-0038 神奈川県川崎市多摩区生田７丁目１９−９ センダビル B1",
               "placeId": "ChIJ6Q-_Xg3xGGAREiKxL1Ajwz8",
               "area": "川崎市多摩区"
+            },
+            {
+              "name": "ロシア料理レストラン ロゴスキー",
+              "address": "日本、〒104-0061 東京都中央区銀座５丁目７−１０ EXITMELSA 7F",
+              "placeId": "ChIJUbDDbOaLGGARK0qGyLxXDK4",
+              "area": "中央区"
+            },
+            {
+              "name": "Cafe RUSSIA カフェロシア Кафе РОССИЯ",
+              "address": "日本、〒180-0004 東京都武蔵野市吉祥寺本町１丁目４−１０ ナインビル B1F",
+              "placeId": "ChIJpZYnxjnuGGARaEgFH5nrqu0",
+              "area": "武蔵野市吉祥寺本町"
+            },
+            {
+              "name": "スンガリー 新宿東口本店",
+              "address": "日本、〒160-0021 東京都新宿区歌舞伎町２丁目４５−６ Ｂ１Ｆ",
+              "placeId": "ChIJ-VAVGiiNGGARBVCicGsjN8Q",
+              "area": "新宿区歌舞伎町"
+            },
+            {
+              "name": "うくるてぃえ Укрытие",
+              "address": "日本、〒231-0042 神奈川県横浜市中区福富町西通り−51−２ ベルポリスパティオ 2階",
+              "placeId": "ChIJEyg6QixdGGARrTpHeCppww0",
+              "area": "横浜市中区福富町"
             }
           ]
         }
@@ -212,7 +130,7 @@
     {
       "cuisineName": "イラン料理",
       "flag": "🇮🇷",
-      "totalCount": 12,
+      "totalCount": 14,
       "byArea": {
         "yokohama-kawasaki": {
           "count": 10,
@@ -222,6 +140,12 @@
               "address": "日本、〒230-0077 神奈川県横浜市鶴見区東寺尾４丁目７−１４ ペルシャビル １F",
               "placeId": "ChIJ-UvK_ndeGGARiZ_7_nFaB1Q",
               "area": "横浜市鶴見区"
+            },
+            {
+              "name": "ジェイハン",
+              "address": "日本、〒231-0868 神奈川県横浜市中区石川町２丁目７０",
+              "placeId": "ChIJkbzriuZcGGAR1tRXyRk4bx8",
+              "area": "横浜市中区石川町"
             },
             {
               "name": "イラン料理レストラン アラジン",
@@ -236,16 +160,10 @@
               "area": "杉並区"
             },
             {
-              "name": "ザザ ドネル ケバブ",
-              "address": "日本、〒220-0005 神奈川県横浜市西区南幸２丁目１５−５ Alic 日進ビル Unnamed Road",
-              "placeId": "ChIJAyHUvQ1cGGARbPNhox-XFHs",
-              "area": "横浜市西区"
-            },
-            {
-              "name": "Asian Dining Apeksha （アジアンダイニングアペクシャ）",
-              "address": "日本、〒214-0001 神奈川県川崎市多摩区菅２丁目４−２２ ２F",
-              "placeId": "ChIJ0xxhx5bxGGARdzmckNG0WHM",
-              "area": "川崎市多摩区"
+              "name": "シーシャバー アパッチ",
+              "address": "日本、〒231-0033 神奈川県横浜市中区長者町８丁目１３３ YACHI BUILDING 1F",
+              "placeId": "ChIJfX3fNItcGGARQcIM8aOAZl4",
+              "area": "横浜市中区長者町"
             },
             {
               "name": "ジャーメ ジャム JameJam",
@@ -254,22 +172,22 @@
               "area": "杉並区"
             },
             {
+              "name": "JOON Persian Restaurant",
+              "address": "Waldorf Astoria NORTH, Al Kurnaysh Br Rd, Ash Shati, Jeddah 21462 サウジアラビア",
+              "placeId": "ChIJZxqniC7bwxUR6xKj6t2Qphs",
+              "area": ""
+            },
+            {
               "name": "イラン料理サダフ",
               "address": "日本、〒285-0834 千葉県佐倉市吉見６０２−３２",
               "placeId": "ChIJNw5vEK6IImARiqIWvHKWcFE",
               "area": "佐倉市"
             },
             {
-              "name": "シーシャバー アパッチ",
-              "address": "日本、〒231-0033 神奈川県横浜市中区長者町８丁目１３３ YACHI BUILDING 1F",
-              "placeId": "ChIJfX3fNItcGGARQcIM8aOAZl4",
-              "area": "横浜市中区長者町"
-            },
-            {
-              "name": "アラシのキッチンArash's Kitchen",
-              "address": "日本、〒606-8392 京都府京都市左京区聖護院山王町１６−４ サンプラザ ２Ｆ",
-              "placeId": "ChIJKd0UG_EIAWARPw-vvvx5S0Q",
-              "area": "市左京区聖護院山王町"
+              "name": "Narenj Restaurant Vancouver",
+              "address": "E 12th St, North Vancouver, BC V7L 2J3 カナダ",
+              "placeId": "ChIJi7NJrW5xhlQRIFM6qpLfgcQ",
+              "area": ""
             },
             {
               "name": "サバラン",
@@ -280,13 +198,25 @@
           ]
         },
         "kanagawa-other": {
-          "count": 2,
+          "count": 4,
           "restaurants": [
             {
               "name": "Caspian",
               "address": "日本、〒230-0077 神奈川県横浜市鶴見区東寺尾４丁目７−１４ ペルシャビル １F",
               "placeId": "ChIJ-UvK_ndeGGARiZ_7_nFaB1Q",
               "area": "横浜市鶴見区"
+            },
+            {
+              "name": "BOLBOL Persian Restaurant",
+              "address": "日本、〒166-0002 東京都杉並区高円寺北３丁目２−１５ 八字ビル 2F",
+              "placeId": "ChIJFbZksX3yGGARiNnvyZ1v1qg",
+              "area": "杉並区"
+            },
+            {
+              "name": "イラン料理レストラン アラジン",
+              "address": "日本、〒150-0012 東京都渋谷区広尾５丁目１４−１４",
+              "placeId": "ChIJgfxbRHeLGGAR8Z--GxaqT0Y",
+              "area": "渋谷区"
             },
             {
               "name": "ジェイハン",
@@ -301,10 +231,10 @@
     {
       "cuisineName": "アルゼンチン料理",
       "flag": "🇦🇷",
-      "totalCount": 24,
+      "totalCount": 15,
       "byArea": {
         "tokyo-23": {
-          "count": 10,
+          "count": 9,
           "restaurants": [
             {
               "name": "コスタ・ラティーナ",
@@ -329,12 +259,6 @@
               "address": "日本、〒151-0064 東京都渋谷区上原２丁目４−８",
               "placeId": "ChIJtzu14UjzGGARIOKWezetu5Q",
               "area": "渋谷区"
-            },
-            {
-              "name": "Casa de Eduardo",
-              "address": "日本、〒164-0011 東京都中野区中央４丁目１−８ 富士シャトー １Ｆ",
-              "placeId": "ChIJ__-PAuryGGARfphmmKfQA_k",
-              "area": "中野区"
             },
             {
               "name": "Restaurante Bar Porteno(リストランテバル・ポルテーニョ)",
@@ -355,21 +279,21 @@
               "area": "港区"
             },
             {
-              "name": "La Nostalgia",
-              "address": "日本、〒248-0014 神奈川県鎌倉市由比ガ浜２丁目６−２２",
-              "placeId": "ChIJRVVpxylFGGAREOESc0kcroo",
-              "area": "鎌倉市"
-            },
-            {
               "name": "Bar El Rocío バル エル ロシオ",
               "address": "日本、〒160-0004 東京都新宿区四谷３丁目４−８ ２F",
               "placeId": "ChIJtyJiYe2MGGARt6QAV5Sclz4",
               "area": "新宿区"
+            },
+            {
+              "name": "La Nostalgia",
+              "address": "日本、〒248-0014 神奈川県鎌倉市由比ガ浜２丁目６−２２",
+              "placeId": "ChIJRVVpxylFGGAREOESc0kcroo",
+              "area": "鎌倉市"
             }
           ]
         },
         "tokyo-outside": {
-          "count": 9,
+          "count": 6,
           "restaurants": [
             {
               "name": "コスタ・ラティーナ",
@@ -384,22 +308,16 @@
               "area": "千代田区"
             },
             {
-              "name": "ミ・チョリパン",
-              "address": "日本、〒151-0064 東京都渋谷区上原２丁目４−８",
-              "placeId": "ChIJtzu14UjzGGARIOKWezetu5Q",
-              "area": "渋谷区"
-            },
-            {
               "name": "アルゼンチングリル",
               "address": "日本、〒160-0023 東京都新宿区西新宿７丁目１９−２２−１０５",
               "placeId": "ChIJi_nZBp6NGGARtnSwv20YJkk",
               "area": "新宿区"
             },
             {
-              "name": "La Nostalgia",
-              "address": "日本、〒248-0014 神奈川県鎌倉市由比ガ浜２丁目６−２２",
-              "placeId": "ChIJRVVpxylFGGAREOESc0kcroo",
-              "area": "鎌倉市"
+              "name": "ミ・チョリパン",
+              "address": "日本、〒151-0064 東京都渋谷区上原２丁目４−８",
+              "placeId": "ChIJtzu14UjzGGARIOKWezetu5Q",
+              "area": "渋谷区"
             },
             {
               "name": "Latina PARRILLA（ラティーナ パリージャ）",
@@ -408,57 +326,10 @@
               "area": "中央区"
             },
             {
-              "name": "TACOS 3Hermanos Shimokitazawa",
-              "address": "日本、〒155-0031 東京都世田谷区北沢２丁目７−５ 下北沢プラッツ 1F",
-              "placeId": "ChIJW2fQ2e_zGGAR2Eq-ClgWoso",
-              "area": "世田谷区"
-            },
-            {
-              "name": "KOBE Beef Emperor Steak – Shibuya Center Gai",
-              "address": "日本、〒150-0042 東京都渋谷区宇田川町２８−１ 高山ランド第15ビル 7階",
-              "placeId": "ChIJXQWg0FaNGGARYUjSccx-6og",
-              "area": "渋谷区宇田川町"
-            },
-            {
               "name": "Restaurante Bar Porteno(リストランテバル・ポルテーニョ)",
               "address": "日本、〒130-0022 東京都墨田区江東橋４丁目２５−１５ 第３東永ビル ２Ｆ",
               "placeId": "ChIJ65UDpdmIGGAR0xNmshusXjA",
               "area": "墨田区"
-            }
-          ]
-        },
-        "kanagawa-other": {
-          "count": 5,
-          "restaurants": [
-            {
-              "name": "La Nostalgia",
-              "address": "日本、〒248-0014 神奈川県鎌倉市由比ガ浜２丁目６−２２",
-              "placeId": "ChIJRVVpxylFGGAREOESc0kcroo",
-              "area": "鎌倉市"
-            },
-            {
-              "name": "レストランLa Rey Empanada ラレイエンパナーダ 王様のエンパナーダ",
-              "address": "日本、〒240-0013 神奈川県横浜市保土ケ谷区帷子町１丁目４４ カサハラビル保土ヶ谷 １０１",
-              "placeId": "ChIJ9wKsRZJbGGARFCHOBCfEIyc",
-              "area": "横浜市保土ケ谷区帷子町"
-            },
-            {
-              "name": "Gochi Dining Cafe",
-              "address": "日本、〒242-0021 神奈川県大和市中央２丁目１４−１２",
-              "placeId": "ChIJ0848wxtXGGAR1UshBNluxYI",
-              "area": "大和市"
-            },
-            {
-              "name": "アルゼンチングリル",
-              "address": "日本、〒160-0023 東京都新宿区西新宿７丁目１９−２２−１０５",
-              "placeId": "ChIJi_nZBp6NGGARtnSwv20YJkk",
-              "area": "新宿区"
-            },
-            {
-              "name": "コスタ・ラティーナ",
-              "address": "日本、〒153-0041 東京都目黒区駒場１丁目１６−１２",
-              "placeId": "ChIJm6DVnVXzGGARDUc8I-cBo2c",
-              "area": "目黒区"
             }
           ]
         }
@@ -467,7 +338,7 @@
     {
       "cuisineName": "カリブ料理",
       "flag": "🇯🇲",
-      "totalCount": 7,
+      "totalCount": 5,
       "byArea": {
         "tokyo-outside": {
           "count": 3,
@@ -493,36 +364,24 @@
           ]
         },
         "yokohama-kawasaki": {
-          "count": 2,
+          "count": 1,
           "restaurants": [
             {
               "name": "YOKOHAMA JERK CENTRE",
               "address": "日本、〒231-0057 神奈川県横浜市中区曙町４丁目５０",
               "placeId": "ChIJuTYYogFdGGARjmy-n9kCCDg",
               "area": "横浜市中区曙町"
-            },
-            {
-              "name": "KINGSTON JERK CHICKEN 弘明寺店",
-              "address": "日本、〒232-0067 神奈川県横浜市南区弘明寺町１３３",
-              "placeId": "ChIJlUQ4RgBbGGARJ363O5FrrlY",
-              "area": "横浜市南区弘明寺町"
             }
           ]
         },
         "kanagawa-other": {
-          "count": 2,
+          "count": 1,
           "restaurants": [
             {
               "name": "YOKOHAMA JERK CENTRE",
               "address": "日本、〒231-0057 神奈川県横浜市中区曙町４丁目５０",
               "placeId": "ChIJuTYYogFdGGARjmy-n9kCCDg",
               "area": "横浜市中区曙町"
-            },
-            {
-              "name": "KINGSTON JERK CHICKEN 弘明寺店",
-              "address": "日本、〒232-0067 神奈川県横浜市南区弘明寺町１３３",
-              "placeId": "ChIJlUQ4RgBbGGARJ363O5FrrlY",
-              "area": "横浜市南区弘明寺町"
             }
           ]
         }
